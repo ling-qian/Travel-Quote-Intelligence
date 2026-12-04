@@ -1,0 +1,4 @@
+# Copy to .dev.vars. Never commit real secrets.
+OPENAI_API_KEY=replace_with_your_api_key
+# Optional; default is https://api.openai.com/v1/responses
+OPENAI_RESPONSES_URL=https://api.openai.com/v1/responses

@@ -1,0 +1,21 @@
+{
+  "name": "travel-quote-intelligence",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Full-stack alpha for hotel supplier quote review on Cloudflare Workers, D1 and R2",
+  "scripts": {
+    "dev": "wrangler dev",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check src/index.js && node --check src/domain.js && node --check src/security.js && node --check public/app.js && node --check tests/worker-integration.test.mjs && npm test",
+    "db:local": "wrangler d1 migrations apply TQI_DB --local",
+    "db:remote": "wrangler d1 migrations apply TQI_DB --remote",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.170.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
